@@ -1,0 +1,77 @@
+<svg width="500" height="500" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yellow dot-matrix watermark -->
+  <g fill="#FFFF00">
+    <!-- Arrow Head -->
+    <circle cx="7.5" cy="0.5" r="0.4"/>
+    <circle cx="8.5" cy="0.5" r="0.4"/>
+    <circle cx="9.5" cy="0.5" r="0.4"/>
+    <circle cx="10.5" cy="0.5" r="0.4"/>
+    <circle cx="11.5" cy="0.5" r="0.4"/>
+    
+    <circle cx="9.5" cy="1.5" r="0.4"/>
+    <circle cx="10.5" cy="1.5" r="0.4"/>
+    <circle cx="11.5" cy="1.5" r="0.4"/>
+    
+    <circle cx="8.5" cy="2.5" r="0.4"/>
+    <circle cx="9.5" cy="2.5" r="0.4"/>
+    <circle cx="10.5" cy="2.5" r="0.4"/>
+    <circle cx="11.5" cy="2.5" r="0.4"/>
+    
+    <!-- Arrow Stem / M Connection -->
+    <circle cx="7.5" cy="3.5" r="0.4"/>
+    <circle cx="8.5" cy="3.5" r="0.4"/>
+    <circle cx="9.5" cy="3.5" r="0.4"/>
+    <circle cx="11.5" cy="3.5" r="0.4"/>
+    
+    <circle cx="6.5" cy="4.5" r="0.4"/>
+    <circle cx="7.5" cy="4.5" r="0.4"/>
+    <circle cx="8.5" cy="4.5" r="0.4"/>
+    <circle cx="11.5" cy="4.5" r="0.4"/>
+
+    <!-- M Body -->
+    <!-- Top Arches -->
+    <circle cx="0.5" cy="3.5" r="0.4"/>
+    <circle cx="1.5" cy="3.5" r="0.4"/>
+    <circle cx="3.5" cy="3.5" r="0.4"/>
+    <circle cx="4.5" cy="3.5" r="0.4"/>
+    
+    <circle cx="0.5" cy="4.5" r="0.4"/>
+    <circle cx="1.5" cy="4.5" r="0.4"/>
+    <circle cx="2.5" cy="4.5" r="0.4"/>
+    <circle cx="3.5" cy="4.5" r="0.4"/>
+    <circle cx="4.5" cy="4.5" r="0.4"/>
+    <circle cx="5.5" cy="4.5" r="0.4"/>
+    
+    <!-- Vertical Legs -->
+    <!-- Leg 1 -->
+    <circle cx="0.5" cy="5.5" r="0.4"/> <circle cx="1.5" cy="5.5" r="0.4"/>
+    <circle cx="0.5" cy="6.5" r="0.4"/> <circle cx="1.5" cy="6.5" r="0.4"/>
+    <circle cx="0.5" cy="7.5" r="0.4"/> <circle cx="1.5" cy="7.5" r="0.4"/>
+    <circle cx="0.5" cy="8.5" r="0.4"/> <circle cx="1.5" cy="8.5" r="0.4"/>
+    <circle cx="0.5" cy="9.5" r="0.4"/> <circle cx="1.5" cy="9.5" r="0.4"/>
+    <circle cx="0.5" cy="10.5" r="0.4"/> <circle cx="1.5" cy="10.5" r="0.4"/>
+    <circle cx="0.5" cy="11.5" r="0.4"/> <circle cx="1.5" cy="11.5" r="0.4"/>
+    
+    <!-- Leg 2 -->
+    <circle cx="5.5" cy="5.5" r="0.4"/>
+    <circle cx="5.5" cy="6.5" r="0.4"/>
+    <circle cx="5.5" cy="7.5" r="0.4"/>
+    <circle cx="5.5" cy="8.5" r="0.4"/>
+    <circle cx="5.5" cy="9.5" r="0.4"/>
+    <circle cx="5.5" cy="10.5" r="0.4"/>
+    <circle cx="5.5" cy="11.5" r="0.4"/>
+    
+    <!-- Leg 3 (Separate 'i' like part) -->
+    <circle cx="9.5" cy="6.5" r="0.4"/> <circle cx="10.5" cy="6.5" r="0.4"/>
+    <circle cx="9.5" cy="7.5" r="0.4"/> <circle cx="10.5" cy="7.5" r="0.4"/>
+    <circle cx="9.5" cy="8.5" r="0.4"/> <circle cx="10.5" cy="8.5" r="0.4"/>
+    <circle cx="9.5" cy="9.5" r="0.4"/> <circle cx="10.5" cy="9.5" r="0.4"/>
+    <circle cx="9.5" cy="10.5" r="0.4"/> <circle cx="10.5" cy="10.5" r="0.4"/>
+    <circle cx="9.5" cy="11.5" r="0.4"/> <circle cx="10.5" cy="11.5" r="0.4"/>
+    
+    <!-- Connector dots -->
+    <circle cx="2.5" cy="5.5" r="0.4"/>
+    <circle cx="6.5" cy="5.5" r="0.4"/>
+    <circle cx="7.5" cy="5.5" r="0.4"/>
+  </g>
+</svg>

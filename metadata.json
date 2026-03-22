@@ -1,0 +1,7 @@
+{
+  "name": "Remix: CNtrl M",
+  "description": "A professional-grade digital photobooth with creative filters and custom frames.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

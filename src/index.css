@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sketch: "Architects Daughter", cursive;
+  
+  --color-brand-bg: #F5F5F5;
+  --color-brand-ink: #1A1A1A;
+  --color-brand-accent: #EFFF00;
+  --color-brand-muted: #636E72;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-ink font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .brutal-border {
+    @apply border-2 border-brand-ink;
+  }
+  
+  .sketch-border {
+    border: 2px solid currentColor;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+
+  .masonry-grid {
+    column-count: 1;
+    column-gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .masonry-grid {
+      column-count: 2;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .masonry-grid {
+      column-count: 3;
+    }
+  }
+
+  .masonry-item {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+  }
+
+  .brutal-button {
+    @apply px-6 py-3 hover:bg-brand-accent hover:text-brand-ink transition-all font-sketch text-lg flex items-center justify-center gap-2;
+    border: 2px solid currentColor;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+
+  /* Vintage Switch Button */
+  .vintage-switch {
+    @apply relative w-16 h-24 bg-[#2D3436] rounded-lg border-2 border-brand-ink shadow-[inset_0_2px_10px_rgba(0,0,0,0.5)] flex flex-col items-center justify-between py-2 cursor-pointer transition-all active:scale-95;
+  }
+
+  .switch-toggle {
+    @apply w-10 h-10 bg-[#4A4A4A] rounded-sm border-2 border-brand-ink shadow-[0_4px_0_#1A1A1A] transition-all duration-200;
+  }
+
+  .switch-toggle.active {
+    @apply translate-y-8 shadow-[0_0_0_#1A1A1A] bg-brand-accent;
+  }
+
+  .switch-label {
+    @apply text-[8px] uppercase tracking-tighter text-white/40 font-mono;
+  }
+}
